@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# pesos dos modelos (arquivos binários; podem ser regerados)
+resultados/**/modelo.pt
+# logs de execução (contêm caminhos locais do computador)
+resultados/logs/

@@ -1,0 +1,32 @@
+{
+  "acuracia": 0.9391891891891891,
+  "precisao": 0.9210526315789473,
+  "recall": 0.958904109589041,
+  "especificidade": 0.92,
+  "f1": 0.9395973154362416,
+  "auc_roc": 0.9711415525114155,
+  "matriz_confusao": {
+    "VN": 69,
+    "FP": 6,
+    "FN": 3,
+    "VP": 70
+  },
+  "limiar_decisao": 0.2746867835521698,
+  "com_limiar_0.5": {
+    "acuracia": 0.7364864864864865,
+    "precisao": 0.9722222222222222,
+    "recall": 0.4794520547945205,
+    "especificidade": 0.9866666666666667,
+    "f1": 0.6422018348623854,
+    "auc_roc": 0.9711415525114155,
+    "matriz_confusao": {
+      "VN": 74,
+      "FP": 1,
+      "FN": 38,
+      "VP": 35
+    }
+  },
+  "parametros_treinaveis": 24,
+  "tempo_treino_segundos": 86.57407569885254,
+  "epocas": 30
+}
